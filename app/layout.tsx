@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
   keywords: ["apartment buzzer app", "open apartment door from phone", "forward intercom to cell phone", "roommates share door buzzer", "apartment intercom phone", "unlock building door remotely"],
   openGraph: { type: "website", siteName: SITE_NAME, title: TITLE, description: DESC, url: SITE_URL },
-  twitter: { card: "summary_large_image", title: TITLE, description: DESC },
+  twitter: { card: "summary_large_image", creator: "@vishalt_dev", title: TITLE, description: DESC },
   robots: { index: true, follow: true },
 };
 

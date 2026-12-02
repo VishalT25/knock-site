@@ -403,6 +403,7 @@ p { margin: 0; text-wrap: pretty; }
 
 .made-by { display: flex; align-items: center; gap: 0.5rem; margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid var(--glass-edge); font-weight: 600; font-size: 0.9375rem; }
 .made-gh { display: inline-grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 50%; color: inherit; transition: background-color 0.2s, transform 0.3s var(--ease-out); }
+.coffee-btn { margin-left: auto; min-height: 2.75rem; font-size: 0.9375rem; }
 .made-gh:hover { background: var(--glass-tint); transform: scale(1.06); }
 
 /* phones: a tighter hero so the Open button is on the first screen, and the notification straddles the phone's edge instead of covering text */
